@@ -1,0 +1,40 @@
+body{
+    margin:0;
+    font-family:Arial;
+}
+
+/* HEADER */
+header{
+    display:flex;
+    justify-content:space-between;
+    padding:15px;
+    background:black;
+    color:white;
+}
+
+.navlist{
+    display:flex;
+    gap:20px;
+    list-style:none;
+}
+
+/* HOME */
+#home{
+    height:300px;
+    background:lightblue;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* TOUR */
+#tour{
+    display:flex;
+    gap:20px;
+    padding:20px;
+}
+
+.tour{
+    padding:20px;
+    background:#eee;
+}
